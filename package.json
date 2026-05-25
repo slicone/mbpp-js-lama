@@ -1,0 +1,12 @@
+{
+  "name": "mbpp-js-lama",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "mbpp_100_next_smallest_palindrome_completion_00.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
